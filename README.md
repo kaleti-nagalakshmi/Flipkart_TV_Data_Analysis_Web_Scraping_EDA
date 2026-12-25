@@ -10,7 +10,7 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 
 ## Workflow
 
-![Project workflow](workflow.png)
+![Project workflow](images/flipkart_workflow.png)
 
 1. **Scraping:** fetch result pages with a one-second pause between them and parse each product card.
 2. **Feature extraction:** derive brand, screen size, resolution and Smart TV status from the product title using string methods and regular expressions.
