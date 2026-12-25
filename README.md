@@ -90,7 +90,9 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 
 ![Discount Analysis](images/h_d.png)
 
-18. Micromax Full HD (5.0) and SONY 4K (4.6) have the highest average ratings by brand and resolution. Listing counts should be checked before relying on these.
+18. SONY (4.54) and Lumio (4.36) have the highest average ratings by brand. Listing counts should be checked before relying on these results.
+
+![rating by brand](images/rating%20by%20brand.png)
 
 ## Recommendations
 
