@@ -54,13 +54,13 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 ![brand](images/brand.png)
 3. The average price (₹51,463) is above the median (₹34,990), as expensive models pull the average up.
 4. 43 inches is the most common screen size.
-5. Ultra HD (4K) is the most common resolution label (424 listings), followed by QLED (312).
+5. Ultra HD (4K) is the most common resolution label (479 listings), followed by QLED (302).
 6. Smart TVs make up 95.3% of listings.
-7. LG and SONY have the highest average prices.
-8. Larger screens generally cost more: the average rises from ₹12,292 (32 in) to ₹27,528 (43 in), ₹49,190 (55 in) and ₹71,450 (65 in), though not at every size.
+7. LG and Metz have the highest average prices.
+8. Larger screens generally cost more: the average rises from ₹13,148 (32 in) to ₹27,240 (43 in), ₹47,009 (55 in) and ₹69,910 (65 in), though not at every size.
 9. MRP and selling price move closely together (correlation 0.92).
-10. Higher discounts are weakly associated with lower ratings (correlation -0.25).
-11. Uniboom, BLACKWAVE and RGL have the highest average discounts.
+10. There is almost no relationship between discount and rating (correlation -0.00308). This indicates that higher discounts do not significantly affect customer ratings.
+11. Uniboom,Cellecor and Mp Brands have the highest average discounts.
 12. Micromax Full HD (5.0) and SONY 4K (4.6) have the highest average ratings by brand and resolution. Listing counts should be checked before relying on these.
 
 ## Recommendations
