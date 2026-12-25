@@ -2,7 +2,7 @@
 
 Scrapes television listings from Flipkart search results and explores pricing, discounts, ratings, screen sizes and brands.
 
-![Flipkart TV Analytics Dashboard](images/Flipkart%20TV%20Analytics%20Dashboard.png)
+
 
 ## Overview
 
