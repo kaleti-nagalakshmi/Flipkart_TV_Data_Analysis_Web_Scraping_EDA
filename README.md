@@ -76,7 +76,9 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 
 11. Larger screens generally cost more: the average rises from ₹13,148 (32 in) to ₹27,240 (43 in), ₹47,009 (55 in) and ₹69,910 (65 in), though not at every size.
 
-12. MRP and selling price move closely together (correlation 0.92).
+![screen_vs_price ](images/sc_vs_price.png)
+
+13. MRP and selling price move closely together (correlation 0.92).
 
 ![MRP vs Price](images/mrp%20vs%20price.png)
 
