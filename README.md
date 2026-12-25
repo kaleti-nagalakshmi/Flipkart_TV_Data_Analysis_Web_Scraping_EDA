@@ -55,14 +55,15 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 3. The average price (₹51,463) is above the median (₹34,990), as expensive models pull the average up.
 ![Price Average Median](images/price_avg_median.png)  
 5. 43 inches is the most common screen size.
-6. Ultra HD (4K) is the most common resolution label (479 listings), followed by QLED (302).
+![Screen Size](images/screensize.png)
+7. Ultra HD (4K) is the most common resolution label (479 listings), followed by QLED (302).
 ![HD Analysis](images/HD.png)
 8. Smart TVs make up 95.3% of listings.
 ![Smart TV Analysis](images/smart_tv%20vs%20no%20smart.png)
 9. LG and Metz have the highest average prices.
 ![Average Price by Brand](images/avg_price_bybrand.png)
 10. Larger screens generally cost more: the average rises from ₹13,148 (32 in) to ₹27,240 (43 in), ₹47,009 (55 in) and ₹69,910 (65 in), though not at every size.
-![Screen Size](images/screensize.png)
+
 12. MRP and selling price move closely together (correlation 0.92).
 ![MRP vs Price](images/mrp%20vs%20price.png)
 14. There is almost no relationship between discount and rating (correlation -0.00308). This indicates that higher discounts do not significantly affect customer ratings.
