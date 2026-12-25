@@ -37,7 +37,7 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 |---|---|
 | Most listed brands | Samsung (256), Foxsky (200) |
 | Average price | ₹51,463 |
-| Median price | ₹34,334 |
+| Median price | ₹34,990 |
 | Price range | ₹6,151 to ₹5,55,848 |
 | Most common screen size | 43 inches |
 | Most common resolution label | Ultra HD (4K), 424 listings |
@@ -52,7 +52,7 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 
 1. Samsung has the most listings (256), followed by Foxsky (200).
 ![brand](images/brand.png)
-3. The average price (₹42,888) is above the median (₹34,334), as expensive models pull the average up.
+3. The average price (₹51,463) is above the median (₹34,990), as expensive models pull the average up.
 4. 43 inches is the most common screen size.
 5. Ultra HD (4K) is the most common resolution label (424 listings), followed by QLED (312).
 6. Smart TVs make up 95.3% of listings.
