@@ -45,8 +45,8 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 | Average rating (after filling missing values) | 4.22 |
 | Highest average price by brand | LG (₹1,22,998), Metz (₹1,06,596) |
 | Highest average discount by brand | Uniboom (67.2%), Cellocar (57%), Mp(56%) |
-| MRP vs selling price correlation | 0.92 |
-| Discount vs rating correlation | -0.25 (weak negative) |
+| MRP vs selling price correlation | 0.94 |
+| Discount vs rating correlation | -0.00308(almost no relationship) |
 
 ## Insights
 
@@ -78,7 +78,7 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 
 ![screen size price ](images/sc%20vs%20price.png)
 
-13. MRP and selling price move closely together (correlation 0.92).
+13. MRP and selling price move closely together (correlation 0.94).
 
 ![MRP vs Price](images/mrp%20vs%20price.png)
 
