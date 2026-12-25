@@ -43,8 +43,8 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 | Most common resolution label | Ultra HD (4K), 424 listings |
 | Smart TV share | 95.3% |
 | Average rating (after filling missing values) | 4.22 |
-| Highest average price by brand | LG (₹88,922), SONY (₹87,280) |
-| Highest average discount by brand | Uniboom (63.2%), BLACKWAVE (57%), RGL (56%) |
+| Highest average price by brand | LG (₹1,22,998), Metz (₹1,06,596) |
+| Highest average discount by brand | Uniboom (67.2%), Cellocar (57%), Mp(56%) |
 | MRP vs selling price correlation | 0.92 |
 | Discount vs rating correlation | -0.25 (weak negative) |
 
