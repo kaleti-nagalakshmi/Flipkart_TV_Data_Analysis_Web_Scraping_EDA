@@ -36,7 +36,6 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 | Metric | Result |
 |---|---|
 | Most listed brands | Samsung (256), Foxsky (200) |
-![brand](images/brand.png)
 | Average price | ₹42,888 |
 | Median price | ₹34,334 |
 | Price range | ₹6,151 to ₹5,55,848 |
@@ -52,16 +51,17 @@ Scrapes television listings from Flipkart search results and explores pricing, d
 ## Insights
 
 1. Samsung has the most listings (256), followed by Foxsky (200).
-2. The average price (₹42,888) is above the median (₹34,334), as expensive models pull the average up.
-3. 43 inches is the most common screen size.
-4. Ultra HD (4K) is the most common resolution label (424 listings), followed by QLED (312).
-5. Smart TVs make up 95.3% of listings.
-6. LG and SONY have the highest average prices.
-7. Larger screens generally cost more: the average rises from ₹12,292 (32 in) to ₹27,528 (43 in), ₹49,190 (55 in) and ₹71,450 (65 in), though not at every size.
-8. MRP and selling price move closely together (correlation 0.92).
-9. Higher discounts are weakly associated with lower ratings (correlation -0.25).
-10. Uniboom, BLACKWAVE and RGL have the highest average discounts.
-11. Micromax Full HD (5.0) and SONY 4K (4.6) have the highest average ratings by brand and resolution. Listing counts should be checked before relying on these.
+![brand](images/brand.png)
+3. The average price (₹42,888) is above the median (₹34,334), as expensive models pull the average up.
+4. 43 inches is the most common screen size.
+5. Ultra HD (4K) is the most common resolution label (424 listings), followed by QLED (312).
+6. Smart TVs make up 95.3% of listings.
+7. LG and SONY have the highest average prices.
+8. Larger screens generally cost more: the average rises from ₹12,292 (32 in) to ₹27,528 (43 in), ₹49,190 (55 in) and ₹71,450 (65 in), though not at every size.
+9. MRP and selling price move closely together (correlation 0.92).
+10. Higher discounts are weakly associated with lower ratings (correlation -0.25).
+11. Uniboom, BLACKWAVE and RGL have the highest average discounts.
+12. Micromax Full HD (5.0) and SONY 4K (4.6) have the highest average ratings by brand and resolution. Listing counts should be checked before relying on these.
 
 ## Recommendations
 
